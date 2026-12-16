@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-labelledby="title desc">
+<title id="title">Botzy document preparation and question-answering pipeline</title>
+<desc id="desc">Document preparation: authorize and register a PDF, extract text with layout warnings, prepare passages with page references, and build a verified search index. Question answering: interpret the question, with early clarification possible, retrieve relevant passages from authorized knowledge, generate an answer or return clarification or insufficient information, then return available sources after checking current access. The searchable index supplies evidence to retrieval.</desc>
+<rect width="1200" height="740" fill="#fcfdfb"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9" fill="none" stroke="#61706a" stroke-width="1.4"/></marker></defs>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#24312d}.label{font-size:13px;letter-spacing:1.4px;fill:#61706a}.sub{font-size:16px;fill:#61706a}.name{font-size:19px;font-weight:600}.small{font-size:14px;fill:#61706a}</style>
+<text x="48" y="48" class="label">BOTZY / DOCUMENT PIPELINE</text>
+<text x="48" y="93" font-size="30">From PDF to an answer with sources</text>
+<text x="48" y="126" class="sub">Preserve context during preparation; select evidence before generating a response</text>
+<text x="48" y="174" class="label">DOCUMENT PREPARATION</text>
+<rect x="48" y="205" width="240" height="135" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="66" y="240" class="name">Upload PDF</text>
+<text x="66" y="274" class="sub">Check bot access</text>
+<text x="66" y="299" class="sub">Register document</text>
+<rect x="336" y="205" width="240" height="135" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="354" y="240" class="name">Extract text</text>
+<text x="354" y="274" class="sub">Native text or OCR</text>
+<text x="354" y="299" class="sub">Keep layout warnings</text>
+<rect x="624" y="205" width="240" height="135" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="642" y="240" class="name">Prepare passages</text>
+<text x="642" y="274" class="sub">Preserve nearby context</text>
+<text x="642" y="299" class="sub">Attach page references</text>
+<rect x="912" y="205" width="240" height="135" rx="8" fill="#eef3ef" stroke="#486d60" stroke-width="1.3"/>
+<text x="930" y="240" class="name">Build search index</text>
+<text x="930" y="274" class="sub">Vectors + source links</text>
+<text x="930" y="299" class="sub">Verify before activation</text>
+<path d="M288 272H326" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M576 272H614" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M864 272H902" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M1032 340V405H456V500" fill="none" stroke="#61706a" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<text x="674" y="392" class="small">Searchable knowledge</text>
+<text x="48" y="464" class="label">QUESTION ANSWERING</text>
+<rect x="48" y="510" width="240" height="135" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="66" y="545" class="name">Read question</text>
+<text x="66" y="579" class="sub">Question + follow-ups</text>
+<text x="66" y="604" class="sub">Use authorized knowledge</text>
+<rect x="336" y="510" width="240" height="135" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="354" y="545" class="name">Retrieve evidence</text>
+<text x="354" y="579" class="sub">Semantic + word matching</text>
+<text x="354" y="604" class="sub">Select relevant passages</text>
+<rect x="624" y="510" width="240" height="135" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="642" y="545" class="name">Choose response</text>
+<text x="642" y="579" class="sub">Generate or decline</text>
+<text x="642" y="604" class="sub">Clarify when needed</text>
+<rect x="912" y="510" width="240" height="135" rx="8" fill="#eef3ef" stroke="#486d60" stroke-width="1.3"/>
+<text x="930" y="545" class="name">Return response</text>
+<text x="930" y="579" class="sub">Answer + source previews</text>
+<text x="930" y="604" class="sub">Check current access</text>
+<path d="M288 577H326" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M576 577H614" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M864 577H902" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="48" y="699" class="sub">Main data flow shown. Clarification can precede retrieval; weak evidence can bypass generation.</text>
+</svg>

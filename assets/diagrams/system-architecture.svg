@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Botzy application architecture</title>
+<desc id="desc">The browser signs in through Supabase Auth and calls FastAPI. FastAPI verifies sessions, checks bot permissions, reads relational metadata, stores PDFs and vectors, and calls Gemini for embeddings and responses. The diagram represents the current local implementation.</desc>
+<rect width="1200" height="720" fill="#fcfdfb"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9" fill="none" stroke="#61706a" stroke-width="1.4"/></marker></defs>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#24312d}.label{font-size:13px;letter-spacing:1.4px;fill:#61706a}.sub{font-size:16px;fill:#61706a}.name{font-size:21px;font-weight:600}.small{font-size:14px;fill:#61706a}</style>
+<text x="48" y="48" class="label">BOTZY / SYSTEM DESIGN</text>
+<text x="48" y="93" font-size="30">A workspace for document-backed chat</text>
+<text x="48" y="126" class="sub">Application responsibilities and data flow</text>
+<rect x="48" y="238" width="260" height="155" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="70" y="273" class="name">Browser</text>
+<text x="70" y="303" class="sub">React + TypeScript</text>
+<text x="70" y="328" class="sub">Workspace and embedded chat</text>
+<rect x="420" y="238" width="360" height="155" rx="8" fill="#eef3ef" stroke="#486d60" stroke-width="1.3"/>
+<text x="442" y="273" class="name">FastAPI</text>
+<text x="442" y="303" class="sub">Authorization + product APIs</text>
+<text x="442" y="328" class="sub">Ingestion, retrieval, generation</text>
+<rect x="48" y="500" width="260" height="112" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="70" y="535" class="name">Supabase Auth</text>
+<text x="70" y="565" class="sub">Sign-in and identity</text>
+<rect x="420" y="500" width="360" height="112" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="442" y="535" class="name">Gemini via LangChain</text>
+<text x="442" y="565" class="sub">Embedding + response models</text>
+<rect x="880" y="187" width="272" height="112" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="902" y="222" class="name">Relational database</text>
+<text x="902" y="252" class="sub">PostgreSQL / SQLite</text>
+<text x="902" y="277" class="sub">Bots, roles, document records</text>
+<rect x="880" y="348" width="272" height="112" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="902" y="383" class="name">Chroma</text>
+<text x="902" y="413" class="sub">Persistent passage vectors</text>
+<rect x="880" y="509" width="272" height="112" rx="8" fill="white" stroke="#cdd7d1" stroke-width="1.3"/>
+<text x="902" y="544" class="name">Document storage</text>
+<text x="902" y="574" class="sub">Uploaded PDFs</text>
+<text x="902" y="599" class="sub">Supabase Storage</text>
+<path d="M308 307H410" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="322" y="289" class="small">API requests</text>
+<path d="M178 393V490" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="194" y="450" class="small">Sign in</text>
+<path d="M420 365H356V556H318" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="367" y="448" class="small">Verify</text>
+<text x="367" y="470" class="small">session</text>
+<path d="M600 393V490" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="615" y="450" class="small">Model calls</text>
+<path d="M780 270H830V243H870" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M780 315H848V404H870" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M780 365H820V565H870" fill="none" stroke="#61706a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="48" y="676" class="sub">Bot-scoped knowledge · retained source references · verified index updates</text>
+</svg>
